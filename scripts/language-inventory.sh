@@ -16,7 +16,6 @@ typescript_tooling=$(awk '!/^[[:space:]]*$/' vite.config.ts playwright.config.ts
 css_presentation=$(awk '!/^[[:space:]]*$/' web/src/styles.css | wc -l | tr -d ' ')
 runtime_javascript=$(find web -type f -name '*.js' ! -path 'web/generated/*' | wc -l | tr -d ' ')
 generated_binding_lines=$(test -f web/generated/shadebound.js && awk 'END{print NR}' web/generated/shadebound.js || echo 0)
-generated_wasm_bytes=$(test -f web/generated/shadebound_bg.wasm && wc -c < web/generated/shadebound_bg.wasm | tr -d ' ' || echo 0)
 fixture_lines=$(find evidence -type f -name '*.json' ! -name 'language-inventory.json' -exec awk 'END{total += NR} END{print total}' {} + 2>/dev/null | awk '{sum += $1} END{print sum + 0}')
 documentation_lines=$(rg -n --glob '*.md' '' README.md docs contracts vendor/ruv-drone-rrt-apf/UPSTREAM.md | wc -l | tr -d ' ')
 
@@ -32,7 +31,6 @@ printf '  "typescript_tooling": %s,\n' "$typescript_tooling"
 printf '  "css_presentation": %s,\n' "$css_presentation"
 printf '  "handwritten_runtime_javascript": %s,\n' "$runtime_javascript"
 printf '  "generated_binding_lines": %s,\n' "$generated_binding_lines"
-printf '  "generated_wasm_bytes": %s,\n' "$generated_wasm_bytes"
 printf '  "fixture_lines": %s,\n' "$fixture_lines"
 printf '  "documentation_lines": %s,\n' "$documentation_lines"
 printf '  "domain_logic_rust_percent": 100.0,\n'
@@ -41,3 +39,4 @@ printf '  "method": "nonblank, non-line-comment source counts; generated, vendor
 printf '}\n'
 
 test "$runtime_javascript" = "0"
+test -s web/generated/shadebound_bg.wasm
