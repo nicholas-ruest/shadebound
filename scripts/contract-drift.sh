@@ -7,5 +7,6 @@ rg -q '"@deck.gl/core": "9.4.2"' package.json
 rg -q '"apache-arrow": "21.2.0"' package.json
 rg -q '"h3-js": "4.5.0"' package.json
 rg -q 'pub fn analyze' src/lib.rs
+cmp src/integrations/ruv_drone_apf.rs vendor/ruv-drone-rrt-apf/src/lib.rs
 for field in route_id point_index x_m y_m is_baseline; do rg -q "$field" contracts/route-arrow-ipc.md; done
 test -s web/generated/shadebound_bg.wasm

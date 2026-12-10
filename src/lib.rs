@@ -14,7 +14,7 @@ use wifi_densepose_worldgraph::{
     EnuPoint, SemanticProvenance, WorldGraph, WorldId, WorldNode, ZoneBoundsEnu,
 };
 
-#[path = "../vendor/ruv-drone-rrt-apf/src/lib.rs"]
+#[path = "integrations/ruv_drone_apf.rs"]
 mod ruv_drone_rrt_apf;
 use ruv_drone_rrt_apf::{Bounds, Obstacle, PlanError, Planner, Point};
 

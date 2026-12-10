@@ -26,7 +26,7 @@ third-party notices and licenses remain their own.
 | Project | Maintainer | License | Pinned revision | Concrete runtime role and source execution | Tested success / rejection | Capability lost if removed |
 |---|---|---|---|---|---|---|
 | [worldgraph](https://github.com/ruvnet/worldgraph) | Ruvnet | MIT OR Apache-2.0 | `48465cc6e5c244f885ea652a89c138d5e58abd3e` | Exact git dependency; `src/lib.rs` executes `WorldGraph`, `WorldId`, typed room/zone/doorway nodes, semantic provenance, schema snapshot and restore | Snapshot replay succeeds; schema 999 rejects | Stable venue identity, provenance and deterministic replay disappear |
-| [ruv-drone](https://github.com/ruvnet/ruv-drone) | Ruvnet | Apache-2.0 | `1e10f44def930d797352a3ccc504438d33e0b618` | Bounded source-derived RRT-APF adapter in `vendor/ruv-drone-rrt-apf`; `src/lib.rs` executes twelve seeded candidates | Repulsion/detour succeeds; blocked direct fallback rejects | Obstacle-aware candidate generation disappears |
+| [ruv-drone](https://github.com/ruvnet/ruv-drone) | Ruvnet | Apache-2.0 | `1e10f44def930d797352a3ccc504438d33e0b618` | Root-executed source-derived adapter in `src/integrations/ruv_drone_apf.rs`, drift-checked against the separately tested `vendor/ruv-drone-rrt-apf` snapshot; `src/lib.rs` executes twelve seeded candidates | Repulsion/detour succeeds; blocked direct fallback rejects | Obstacle-aware candidate generation disappears |
 
 ![WorldGraph typed topology](docs/assets/01-worldgraph-topology.svg)
 
@@ -115,7 +115,7 @@ XML checks and the language inventory.
 
 Reproducible with `./scripts/language-inventory.sh`:
 
-- Rust production: 894 lines; Rust tests: 100; Rust evidence: 10; vendored
+- Rust production: 1,075 lines; Rust tests: 100; Rust evidence: 10; vendored
   Ruvnet adapter: 181 plus 30 vendored test lines.
 - TypeScript presentation/transport: 284 lines; TypeScript tests: 169;
   TypeScript tooling: 47; presentation CSS: 49.

@@ -5,7 +5,7 @@ count_code() {
   awk '!/^[[:space:]]*$/ && !/^[[:space:]]*\/\//' | wc -l | tr -d ' '
 }
 
-rust_production=$(awk '/^#\[cfg\(test\)\]/{exit} {print}' src/lib.rs | count_code)
+rust_production=$(( $(awk '/^#\[cfg\(test\)\]/{exit} {print}' src/lib.rs | count_code) + $(find src/integrations -type f -name '*.rs' -exec awk '/^#\[cfg\(test\)\]/{exit} !/^[[:space:]]*$/ && !/^[[:space:]]*\/\//' {} + | wc -l | tr -d ' ') ))
 rust_tests=$(awk 'seen {print} /^#\[cfg\(test\)\]/{seen=1}' src/lib.rs | count_code)
 rust_evidence=$(find src/bin -type f -name '*.rs' -exec awk '!/^[[:space:]]*$/ && !/^[[:space:]]*\/\//' {} + | wc -l | tr -d ' ')
 rust_vendor=$(awk '/^#\[cfg\(test\)\]/{exit} {print}' vendor/ruv-drone-rrt-apf/src/lib.rs | count_code)
