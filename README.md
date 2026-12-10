@@ -91,7 +91,7 @@ TypeScript semantic fallback. See `docs/ADR-001-shadebound.md`.
 
 ## Run and verify
 
-Requirements: Rust 1.88, Node 22, `wasm-pack`, `cargo-audit`, Chromium for
+Requirements: Rust 1.88, Node 22, `wasm-pack` 0.13.1, `cargo-audit`, Chromium for
 Playwright, `xmllint`, and `rg`.
 
 ```bash

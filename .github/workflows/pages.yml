@@ -18,7 +18,8 @@ jobs:
         with: { toolchain: '1.88.0', targets: wasm32-unknown-unknown }
       - uses: actions/setup-node@v6
         with: { node-version: '22', cache: npm }
-      - run: cargo install wasm-pack --locked
+      # Match the MSRV-compatible packager exercised by exact-sha-validation.
+      - run: cargo install wasm-pack --version 0.13.1 --locked
       - run: npm ci && npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4

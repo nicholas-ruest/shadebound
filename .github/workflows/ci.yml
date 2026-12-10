@@ -12,7 +12,9 @@ jobs:
         with: { node-version: '22', cache: npm }
       - run: sudo apt-get update && sudo apt-get install -y ripgrep libxml2-utils
       - run: cargo install cargo-audit --locked
-      - run: cargo install wasm-pack --locked
+      # wasm-pack 0.15.x currently resolves a cargo-platform release that
+      # requires Rust 1.91; keep the packager compatible with our 1.88 MSRV.
+      - run: cargo install wasm-pack --version 0.13.1 --locked
       - run: npm ci && npx playwright install --with-deps chromium
       - run: ./scripts/validate.sh
       - uses: actions/upload-artifact@v6
