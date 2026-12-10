@@ -10,7 +10,7 @@
   "css_presentation": 49,
   "handwritten_runtime_javascript": 0,
   "generated_binding_lines": 221,
-  "generated_wasm_bytes": 790921,
+  "generated_wasm_bytes": 790913,
   "fixture_lines": 589,
   "documentation_lines": 295,
   "domain_logic_rust_percent": 100.0,

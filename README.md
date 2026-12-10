@@ -120,7 +120,7 @@ Reproducible with `./scripts/language-inventory.sh`:
 - TypeScript presentation/transport: 284 lines; TypeScript tests: 169;
   TypeScript tooling: 47; presentation CSS: 49.
 - handwritten runtime JavaScript: 0 files / 0 lines.
-- generated bindings: 221 lines; generated WASM: 790,921 bytes.
+- generated bindings: 221 lines; generated WASM: 790,913 bytes.
 - fixtures: 589 lines; documentation: 295 lines.
 - domain and functional logic excluding presentation: **100% Rust**.
 
