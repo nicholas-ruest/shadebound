@@ -1,0 +1,19 @@
+{
+  "rust_production": 894,
+  "rust_tests": 100,
+  "rust_evidence": 10,
+  "rust_vendored_integration": 181,
+  "rust_vendored_tests": 30,
+  "typescript_presentation_and_transport": 284,
+  "typescript_tests": 169,
+  "typescript_tooling": 47,
+  "css_presentation": 49,
+  "handwritten_runtime_javascript": 0,
+  "generated_binding_lines": 221,
+  "generated_wasm_bytes": 790921,
+  "fixture_lines": 589,
+  "documentation_lines": 295,
+  "domain_logic_rust_percent": 100.0,
+  "functional_source_rust_percent_excluding_presentation": 100.0,
+  "method": "nonblank, non-line-comment source counts; generated, vendored, tests, fixtures, docs and presentation-only code reported separately"
+}

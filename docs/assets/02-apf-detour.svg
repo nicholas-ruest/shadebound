@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Seeded RRT-APF generates a blocked-zone detour</title>
+  <desc id="desc">A dashed shortest line crosses a blocked island while the orange APF route grows around its repulsive field.</desc>
+  <rect width="960" height="360" rx="28" fill="#17251f"/>
+  <text x="48" y="58" fill="#fff9e9" font-family="system-ui" font-size="24" font-weight="700">Repulsion creates another way through</text>
+  <text x="48" y="88" fill="#a9bcb3" font-family="system-ui" font-size="14">RUV-DRONE RRT-APF · SEEDED · BOUNDED · FAIL-CLOSED</text>
+  <path d="M90 260 L860 120" fill="none" stroke="#839088" stroke-width="5" stroke-dasharray="13 13"/>
+  <circle cx="505" cy="184" r="75" fill="#d8653622" stroke="#d86536" stroke-width="3" stroke-dasharray="8 8">
+    <animate attributeName="r" values="66;82;66" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".55;1;.55" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="505" cy="184" r="36" fill="#d86536"/>
+  <text x="505" y="190" fill="white" text-anchor="middle" font-family="system-ui" font-size="14">blocked</text>
+  <path id="detour" d="M90 260 C260 300 365 310 440 280 C575 228 620 100 860 120" fill="none" stroke="#ff9a61" stroke-width="9" stroke-linecap="round" stroke-dasharray="950" stroke-dashoffset="950">
+    <animate attributeName="stroke-dashoffset" values="950;0;0" keyTimes="0;.75;1" dur="4s" repeatCount="indefinite"/>
+  </path>
+  <circle r="11" fill="#fff7df"><animateMotion dur="4s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1"><mpath href="#detour"/></animateMotion></circle>
+  <text x="48" y="330" fill="#a9bcb3" font-family="monospace" font-size="14">direct fallback + blocked intersection → reject</text>
+</svg>

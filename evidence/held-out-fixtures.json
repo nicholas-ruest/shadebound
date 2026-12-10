@@ -1,0 +1,542 @@
+[
+  {
+    "id": "eval-00",
+    "profile_id": "profile-0",
+    "seed": 10000,
+    "time_window": "calm",
+    "limits": {
+      "noise": 36,
+      "heat": 34,
+      "crowd": 38,
+      "max_distance_overhead_pct": 8,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 0.2,
+      "heat": 0.1,
+      "crowd": 0.5
+    }
+  },
+  {
+    "id": "eval-01",
+    "profile_id": "profile-1",
+    "seed": 10097,
+    "time_window": "typical",
+    "limits": {
+      "noise": 40,
+      "heat": 39,
+      "crowd": 42,
+      "max_distance_overhead_pct": 12,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 3.8,
+      "heat": 2.4,
+      "crowd": 2
+    }
+  },
+  {
+    "id": "eval-02",
+    "profile_id": "profile-2",
+    "seed": 10194,
+    "time_window": "busy",
+    "limits": {
+      "noise": 44,
+      "heat": 44,
+      "crowd": 46,
+      "max_distance_overhead_pct": 16,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 1.5,
+      "heat": 3.4,
+      "crowd": 3.5
+    }
+  },
+  {
+    "id": "eval-03",
+    "profile_id": "profile-3",
+    "seed": 10291,
+    "time_window": "calm",
+    "limits": {
+      "noise": 48,
+      "heat": 49,
+      "crowd": 50,
+      "max_distance_overhead_pct": 20,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 4.4,
+      "heat": 1.2,
+      "crowd": 4.7
+    }
+  },
+  {
+    "id": "eval-04",
+    "profile_id": "profile-4",
+    "seed": 10388,
+    "time_window": "typical",
+    "limits": {
+      "noise": 52,
+      "heat": 34,
+      "crowd": 54,
+      "max_distance_overhead_pct": 8,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 2.7,
+      "heat": 2.9,
+      "crowd": 5.5
+    }
+  },
+  {
+    "id": "eval-05",
+    "profile_id": "profile-5",
+    "seed": 10485,
+    "time_window": "busy",
+    "limits": {
+      "noise": 36,
+      "heat": 39,
+      "crowd": 58,
+      "max_distance_overhead_pct": 12,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 0.2,
+      "heat": 0.1,
+      "crowd": 0.5
+    }
+  },
+  {
+    "id": "eval-06",
+    "profile_id": "profile-0",
+    "seed": 10582,
+    "time_window": "calm",
+    "limits": {
+      "noise": 40,
+      "heat": 44,
+      "crowd": 38,
+      "max_distance_overhead_pct": 16,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 3.8,
+      "heat": 2.4,
+      "crowd": 2
+    }
+  },
+  {
+    "id": "eval-07",
+    "profile_id": "profile-1",
+    "seed": 10679,
+    "time_window": "typical",
+    "limits": {
+      "noise": 44,
+      "heat": 49,
+      "crowd": 42,
+      "max_distance_overhead_pct": 20,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 1.5,
+      "heat": 3.4,
+      "crowd": 3.5
+    }
+  },
+  {
+    "id": "eval-08",
+    "profile_id": "profile-2",
+    "seed": 10776,
+    "time_window": "busy",
+    "limits": {
+      "noise": 48,
+      "heat": 34,
+      "crowd": 46,
+      "max_distance_overhead_pct": 8,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 4.4,
+      "heat": 1.2,
+      "crowd": 4.7
+    }
+  },
+  {
+    "id": "eval-09",
+    "profile_id": "profile-3",
+    "seed": 10873,
+    "time_window": "calm",
+    "limits": {
+      "noise": 52,
+      "heat": 39,
+      "crowd": 50,
+      "max_distance_overhead_pct": 12,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 2.7,
+      "heat": 2.9,
+      "crowd": 5.5
+    }
+  },
+  {
+    "id": "eval-10",
+    "profile_id": "profile-4",
+    "seed": 10970,
+    "time_window": "typical",
+    "limits": {
+      "noise": 36,
+      "heat": 44,
+      "crowd": 54,
+      "max_distance_overhead_pct": 16,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 0.2,
+      "heat": 0.1,
+      "crowd": 0.5
+    }
+  },
+  {
+    "id": "eval-11",
+    "profile_id": "profile-5",
+    "seed": 11067,
+    "time_window": "busy",
+    "limits": {
+      "noise": 40,
+      "heat": 49,
+      "crowd": 58,
+      "max_distance_overhead_pct": 20,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 3.8,
+      "heat": 2.4,
+      "crowd": 2
+    }
+  },
+  {
+    "id": "eval-12",
+    "profile_id": "profile-0",
+    "seed": 11164,
+    "time_window": "calm",
+    "limits": {
+      "noise": 44,
+      "heat": 34,
+      "crowd": 38,
+      "max_distance_overhead_pct": 8,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 1.5,
+      "heat": 3.4,
+      "crowd": 3.5
+    }
+  },
+  {
+    "id": "eval-13",
+    "profile_id": "profile-1",
+    "seed": 11261,
+    "time_window": "typical",
+    "limits": {
+      "noise": 48,
+      "heat": 39,
+      "crowd": 42,
+      "max_distance_overhead_pct": 12,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 4.4,
+      "heat": 1.2,
+      "crowd": 4.7
+    }
+  },
+  {
+    "id": "eval-14",
+    "profile_id": "profile-2",
+    "seed": 11358,
+    "time_window": "busy",
+    "limits": {
+      "noise": 52,
+      "heat": 44,
+      "crowd": 46,
+      "max_distance_overhead_pct": 16,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 2.7,
+      "heat": 2.9,
+      "crowd": 5.5
+    }
+  },
+  {
+    "id": "eval-15",
+    "profile_id": "profile-3",
+    "seed": 11455,
+    "time_window": "calm",
+    "limits": {
+      "noise": 36,
+      "heat": 49,
+      "crowd": 50,
+      "max_distance_overhead_pct": 20,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 0.2,
+      "heat": 0.1,
+      "crowd": 0.5
+    }
+  },
+  {
+    "id": "eval-16",
+    "profile_id": "profile-4",
+    "seed": 11552,
+    "time_window": "typical",
+    "limits": {
+      "noise": 40,
+      "heat": 34,
+      "crowd": 54,
+      "max_distance_overhead_pct": 8,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 3.8,
+      "heat": 2.4,
+      "crowd": 2
+    }
+  },
+  {
+    "id": "eval-17",
+    "profile_id": "profile-5",
+    "seed": 11649,
+    "time_window": "busy",
+    "limits": {
+      "noise": 44,
+      "heat": 39,
+      "crowd": 58,
+      "max_distance_overhead_pct": 12,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 1.5,
+      "heat": 3.4,
+      "crowd": 3.5
+    }
+  },
+  {
+    "id": "eval-18",
+    "profile_id": "profile-0",
+    "seed": 11746,
+    "time_window": "calm",
+    "limits": {
+      "noise": 48,
+      "heat": 44,
+      "crowd": 38,
+      "max_distance_overhead_pct": 16,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 4.4,
+      "heat": 1.2,
+      "crowd": 4.7
+    }
+  },
+  {
+    "id": "eval-19",
+    "profile_id": "profile-1",
+    "seed": 11843,
+    "time_window": "typical",
+    "limits": {
+      "noise": 52,
+      "heat": 49,
+      "crowd": 42,
+      "max_distance_overhead_pct": 20,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 2.7,
+      "heat": 2.9,
+      "crowd": 5.5
+    }
+  },
+  {
+    "id": "eval-20",
+    "profile_id": "profile-2",
+    "seed": 11940,
+    "time_window": "busy",
+    "limits": {
+      "noise": 36,
+      "heat": 34,
+      "crowd": 46,
+      "max_distance_overhead_pct": 8,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 0.2,
+      "heat": 0.1,
+      "crowd": 0.5
+    }
+  },
+  {
+    "id": "eval-21",
+    "profile_id": "profile-3",
+    "seed": 12037,
+    "time_window": "calm",
+    "limits": {
+      "noise": 40,
+      "heat": 39,
+      "crowd": 50,
+      "max_distance_overhead_pct": 12,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 3.8,
+      "heat": 2.4,
+      "crowd": 2
+    }
+  },
+  {
+    "id": "eval-22",
+    "profile_id": "profile-4",
+    "seed": 12134,
+    "time_window": "typical",
+    "limits": {
+      "noise": 44,
+      "heat": 44,
+      "crowd": 54,
+      "max_distance_overhead_pct": 16,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 1.5,
+      "heat": 3.4,
+      "crowd": 3.5
+    }
+  },
+  {
+    "id": "eval-23",
+    "profile_id": "profile-5",
+    "seed": 12231,
+    "time_window": "busy",
+    "limits": {
+      "noise": 48,
+      "heat": 49,
+      "crowd": 58,
+      "max_distance_overhead_pct": 20,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 4.4,
+      "heat": 1.2,
+      "crowd": 4.7
+    }
+  },
+  {
+    "id": "eval-24",
+    "profile_id": "profile-0",
+    "seed": 12328,
+    "time_window": "calm",
+    "limits": {
+      "noise": 52,
+      "heat": 34,
+      "crowd": 38,
+      "max_distance_overhead_pct": 8,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 2.7,
+      "heat": 2.9,
+      "crowd": 5.5
+    }
+  },
+  {
+    "id": "eval-25",
+    "profile_id": "profile-1",
+    "seed": 12425,
+    "time_window": "typical",
+    "limits": {
+      "noise": 36,
+      "heat": 39,
+      "crowd": 42,
+      "max_distance_overhead_pct": 12,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 0.2,
+      "heat": 0.1,
+      "crowd": 0.5
+    }
+  },
+  {
+    "id": "eval-26",
+    "profile_id": "profile-2",
+    "seed": 12522,
+    "time_window": "busy",
+    "limits": {
+      "noise": 40,
+      "heat": 44,
+      "crowd": 46,
+      "max_distance_overhead_pct": 16,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 3.8,
+      "heat": 2.4,
+      "crowd": 2
+    }
+  },
+  {
+    "id": "eval-27",
+    "profile_id": "profile-3",
+    "seed": 12619,
+    "time_window": "calm",
+    "limits": {
+      "noise": 44,
+      "heat": 49,
+      "crowd": 50,
+      "max_distance_overhead_pct": 20,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 1.5,
+      "heat": 3.4,
+      "crowd": 3.5
+    }
+  },
+  {
+    "id": "eval-28",
+    "profile_id": "profile-4",
+    "seed": 12716,
+    "time_window": "typical",
+    "limits": {
+      "noise": 48,
+      "heat": 34,
+      "crowd": 54,
+      "max_distance_overhead_pct": 8,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 4.4,
+      "heat": 1.2,
+      "crowd": 4.7
+    }
+  },
+  {
+    "id": "eval-29",
+    "profile_id": "profile-5",
+    "seed": 12813,
+    "time_window": "busy",
+    "limits": {
+      "noise": 52,
+      "heat": 39,
+      "crowd": 58,
+      "max_distance_overhead_pct": 12,
+      "step_free": true
+    },
+    "realized_residuals": {
+      "noise": 2.7,
+      "heat": 2.9,
+      "crowd": 5.5
+    }
+  }
+]

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Typed venue topology becomes a replayable WorldGraph</title>
+  <desc id="desc">Rooms, zones, doorways and provenance nodes join into a typed graph while a receipt pulse travels across the accepted edges.</desc>
+  <rect width="960" height="360" rx="28" fill="#f4f0e4"/>
+  <text x="48" y="58" fill="#183027" font-family="system-ui" font-size="24" font-weight="700">Venue facts keep their identity</text>
+  <text x="48" y="88" fill="#607168" font-family="system-ui" font-size="14">WORLDGRAPH · STABLE IDS · PROVENANCE · REPLAY</text>
+  <path id="topology" d="M90 230 L270 150 L450 230 L640 140 L850 220" fill="none" stroke="#8daea0" stroke-width="8" stroke-linecap="round"/>
+  <g font-family="system-ui" text-anchor="middle">
+    <g><circle cx="90" cy="230" r="33" fill="#183027"/><text x="90" y="236" fill="white" font-size="16">entry</text></g>
+    <g><circle cx="270" cy="150" r="40" fill="#d86536"/><text x="270" y="156" fill="white" font-size="16">zone</text></g>
+    <g><circle cx="450" cy="230" r="42" fill="#31735d"/><text x="450" y="236" fill="white" font-size="16">room</text></g>
+    <g><circle cx="640" cy="140" r="44" fill="#c59645"/><text x="640" y="146" fill="white" font-size="16">evidence</text></g>
+    <g><circle cx="850" cy="220" r="36" fill="#183027"/><text x="850" y="226" fill="white" font-size="16">goal</text></g>
+  </g>
+  <circle r="12" fill="#fff4d7" stroke="#d86536" stroke-width="5">
+    <animateMotion dur="4s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1"><mpath href="#topology"/></animateMotion>
+  </circle>
+  <text x="48" y="325" fill="#607168" font-family="monospace" font-size="14">snapshot schema v2 · deterministic receipt</text>
+</svg>

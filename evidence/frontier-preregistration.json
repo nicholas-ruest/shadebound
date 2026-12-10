@@ -1,0 +1,15 @@
+{
+  "frozen_before_held_out_execution": true,
+  "mechanism": "split-conformal non-fungible chance-constrained selection over seeded RRT-APF candidates",
+  "calibration": { "fixtures": 12, "source": "calibration-fixtures.json", "seed_range": "0..11", "alpha": 0.10, "quantile": "ceil((n+1)*(1-alpha))", "radii": { "noise": 4.0, "heat": 3.0, "crowd": 5.0 } },
+  "held_out": { "fixtures": 30, "source": "held-out-fixtures.json", "seeds": "10000 + fixture*97", "profiles": 6, "time_windows": 3, "infeasible_seeds": "20000..20005" },
+  "thresholds": {
+    "candidate_violation_rate_max": 0.1,
+    "violation_improvement_points_min": 0.3,
+    "supported_route_completion_min": 0.9,
+    "median_distance_overhead_pct_max": 25.0,
+    "false_safe_count_max": 0,
+    "deterministic_replay_mismatches_max": 0
+  },
+  "non_claim": "Authored synthetic fixtures test mechanism behavior only, not real comfort, accessibility, crowd prediction, or safety."
+}

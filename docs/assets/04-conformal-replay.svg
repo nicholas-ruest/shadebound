@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Split-conformal support and deterministic replay</title>
+  <desc id="desc">Calibration residuals freeze an uncertainty radius, held-out routes pass through a support gate, and the accepted receipt replays identically.</desc>
+  <rect width="960" height="360" rx="28" fill="#17251f"/>
+  <text x="48" y="58" fill="#fff9e9" font-family="system-ui" font-size="24" font-weight="700">Calibrate once. Test elsewhere. Replay exactly.</text>
+  <text x="48" y="88" fill="#a9bcb3" font-family="system-ui" font-size="14">12 CALIBRATION · 30 HELD-OUT · 6 INFEASIBLE · 0 FALSE-SAFE</text>
+  <g font-family="system-ui" text-anchor="middle">
+    <rect x="55" y="140" width="205" height="110" rx="18" fill="#2b4037"/><text x="158" y="184" fill="#fff" font-size="18">calibration</text><text x="158" y="214" fill="#a9bcb3" font-size="14">freeze q₁ q₂ q₃</text>
+    <rect x="375" y="140" width="205" height="110" rx="18" fill="#2b4037"/><text x="478" y="184" fill="#fff" font-size="18">held-out gate</text><text x="478" y="214" fill="#a9bcb3" font-size="14">every ledger passes</text>
+    <rect x="695" y="140" width="205" height="110" rx="18" fill="#2f705a"/><text x="798" y="184" fill="#fff" font-size="18">receipt</text><text x="798" y="214" fill="#d5ebe2" font-family="monospace" font-size="14">e48aed439d8fd9bf</text>
+  </g>
+  <path id="flow" d="M260 195 H375 M580 195 H695" stroke="#ff9a61" stroke-width="7" fill="none" stroke-dasharray="12 10"><animate attributeName="stroke-dashoffset" values="44;0" dur="1.4s" repeatCount="indefinite"/></path>
+  <circle cx="798" cy="195" r="72" fill="none" stroke="#b6e0d0" stroke-width="3"><animate attributeName="r" values="62;82;62" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+  <text x="48" y="320" fill="#a9bcb3" font-family="monospace" font-size="14">same request + revisions + evidence → same route + receipt</text>
+</svg>

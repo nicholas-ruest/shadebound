@@ -1,0 +1,14 @@
+[
+  {"id":"cal-00","seed":0,"predicted":{"noise":20.0,"heat":18.0,"crowd":16.0},"observed":{"noise":20.5,"heat":18.4,"crowd":16.7}},
+  {"id":"cal-01","seed":1,"predicted":{"noise":22.0,"heat":19.0,"crowd":18.0},"observed":{"noise":23.0,"heat":19.8,"crowd":19.1}},
+  {"id":"cal-02","seed":2,"predicted":{"noise":24.0,"heat":21.0,"crowd":20.0},"observed":{"noise":25.5,"heat":22.1,"crowd":21.8}},
+  {"id":"cal-03","seed":3,"predicted":{"noise":21.0,"heat":20.0,"crowd":19.0},"observed":{"noise":23.0,"heat":21.4,"crowd":21.2}},
+  {"id":"cal-04","seed":4,"predicted":{"noise":25.0,"heat":22.0,"crowd":21.0},"observed":{"noise":27.4,"heat":23.7,"crowd":23.7}},
+  {"id":"cal-05","seed":5,"predicted":{"noise":23.0,"heat":24.0,"crowd":22.0},"observed":{"noise":25.7,"heat":25.9,"crowd":25.1}},
+  {"id":"cal-06","seed":6,"predicted":{"noise":26.0,"heat":23.0,"crowd":24.0},"observed":{"noise":29.0,"heat":25.1,"crowd":27.5}},
+  {"id":"cal-07","seed":7,"predicted":{"noise":27.0,"heat":25.0,"crowd":23.0},"observed":{"noise":30.2,"heat":27.3,"crowd":26.9}},
+  {"id":"cal-08","seed":8,"predicted":{"noise":28.0,"heat":26.0,"crowd":25.0},"observed":{"noise":31.4,"heat":28.5,"crowd":29.2}},
+  {"id":"cal-09","seed":9,"predicted":{"noise":29.0,"heat":27.0,"crowd":26.0},"observed":{"noise":32.6,"heat":29.7,"crowd":30.6}},
+  {"id":"cal-10","seed":10,"predicted":{"noise":30.0,"heat":28.0,"crowd":27.0},"observed":{"noise":33.8,"heat":30.9,"crowd":31.8}},
+  {"id":"cal-11","seed":11,"predicted":{"noise":31.0,"heat":29.0,"crowd":28.0},"observed":{"noise":35.0,"heat":32.0,"crowd":33.0}}
+]

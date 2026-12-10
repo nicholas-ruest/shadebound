@@ -1,0 +1,18 @@
+{
+  "calibration_fixtures": 12,
+  "held_out_fixtures": 30,
+  "baseline_violation_rate": 1.0,
+  "candidate_violation_rate": 0.0,
+  "violation_improvement_points": 1.0,
+  "supported_route_completion": 1.0,
+  "median_distance_overhead_pct": 3.56,
+  "false_safe_count": 0,
+  "deterministic_replay_mismatches": 0,
+  "calibration_radii_derived_from_fixtures": true,
+  "selection_evaluation_seed_overlap_count": 0,
+  "held_out_unique_profiles": 6,
+  "held_out_time_windows": 3,
+  "threshold_passed": true,
+  "fixture_boundary": "calibration seeds 0..11; held-out seeds 10000 + fixture*97; infeasible seeds 20000..20005",
+  "non_claim": "Authored synthetic venue fixtures test mechanism behavior, not real visitor comfort, accessibility, or safety."
+}

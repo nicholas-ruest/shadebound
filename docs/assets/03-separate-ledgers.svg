@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Three burden ledgers stay non-fungible</title>
+  <desc id="desc">Noise, heat and crowd upper bounds rise independently toward their ceilings; none cancels another.</desc>
+  <rect width="960" height="360" rx="28" fill="#f4f0e4"/>
+  <text x="48" y="58" fill="#183027" font-family="system-ui" font-size="24" font-weight="700">No good result erases a breached limit</text>
+  <text x="48" y="88" fill="#607168" font-family="system-ui" font-size="14">NON-FUNGIBLE LEDGERS · CONJUNCTION · EXPLICIT ABSTENTION</text>
+  <g font-family="system-ui" font-size="17" fill="#183027">
+    <text x="65" y="158">Noise</text><text x="65" y="226">Heat</text><text x="65" y="294">Crowd</text>
+  </g>
+  <g fill="#ddd8ca"><rect x="160" y="135" width="680" height="28" rx="14"/><rect x="160" y="203" width="680" height="28" rx="14"/><rect x="160" y="271" width="680" height="28" rx="14"/></g>
+  <g fill="#31735d">
+    <rect x="160" y="135" height="28" rx="14"><animate attributeName="width" values="0;360;360" keyTimes="0;.65;1" dur="4s" repeatCount="indefinite"/></rect>
+    <rect x="160" y="203" height="28" rx="14"><animate attributeName="width" values="0;290;290" keyTimes="0;.65;1" dur="4s" repeatCount="indefinite"/></rect>
+    <rect x="160" y="271" height="28" rx="14"><animate attributeName="width" values="0;410;410" keyTimes="0;.65;1" dur="4s" repeatCount="indefinite"/></rect>
+  </g>
+  <g stroke="#d86536" stroke-width="5"><path d="M700 128v42"/><path d="M650 196v42"/><path d="M735 264v42"/></g>
+  <g fill="#607168" font-family="monospace" font-size="13"><text x="708" y="153">ceiling</text><text x="658" y="221">ceiling</text><text x="743" y="289">ceiling</text></g>
+  <text x="48" y="330" fill="#607168" font-family="monospace" font-size="14">feasible = noise ∧ heat ∧ crowd ∧ step-free ∧ clearance</text>
+</svg>
